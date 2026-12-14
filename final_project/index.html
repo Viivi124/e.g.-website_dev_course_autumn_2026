@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>COFFEE HOME</title>
+        <title>Etusivu - COFFEE HOME</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
@@ -13,22 +13,20 @@
         <h1>COFFEE HOME</h1>
 
         <nav class="desktop-menu">
-            <a href="">Menu</a>
-            <a href="">Kahvilat</a>
-            <a href="">Pöytävaraukset</a>
-            <a href="">Meistä</a>
-            <a href="">Yhteystiedot</a>
+            <a href="#menu">Menu</a>
+            <a href="#kahvilat">Kahvilat</a>
+            <a href="#pöytävaraukset">Pöytävaraukset</a>
+            <a href="#meistä">Meistä</a>
         </nav>
         
 
      <div class="dropdown">
         <button>Lisää</button>
         <div class="dropdown-content">
-            <a href="">Menu</a>
-            <a href="">Kahvilat</a>
-            <a href="">Pöytävaraukset</a>
-            <a href="">Meistä</a>
-            <a href="">Yhteystiedot</a>
+            <a href="#menu">Menu</a>
+            <a href="#kahvilat">Kahvilat</a>
+            <a href="#pöytävaraukset">Pöytävaraukset</a>
+            <a href="#meistä">Meistä</a>
         </div>
      </div>
 
@@ -43,7 +41,7 @@
                 <img src="kahvi.jpg" alt="Kahvi" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Jää kahvi - 4,00 €</h3>
+                <h2>Jää kahvi - 4,00 €</h2>
                 <p>Kylmä kahvijuoma, joka on valmistettu kahvista ja maidosta </p>
             </div>
         </div>
@@ -52,7 +50,7 @@
                 <img src="oreo.jpg" alt="Oreo" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Oreo - 3,50 €</h3>
+                <h2>Oreo - 3,50 €</h2>
                 <p>Kermainen Oreo-kahvijuoma suklaisella maulla</p>
             </div>
         </div>
@@ -61,7 +59,7 @@
                 <img src="yellow.jpg" alt="Keltainen" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Inkivääri - 4,00 €</h3>
+                <h2>Inkivääri - 4,00 €</h2>
                 <p>Raikas ja mausteinen inkiväärijuoma</p>
             </div>
         </div>
@@ -70,7 +68,7 @@
                 <img src="mango.jpg" alt="Mango" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Mango - 3,50 €</h3>
+                <h2>Mango - 3,50 €</h2>
                 <p>Makea ja raikas mangojuoma</p>
             </div>
         </div>
@@ -83,7 +81,7 @@
                 <img src="suklaa.jpg" alt="Suklaa" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Suklaakakku - 5,00 €</h3>
+                <h2>Suklaakakku - 5,00 €</h2>
                 <p>Pehmeä suklaakakku täyteläisellä suklaatäyteellä</p>
             </div>
         </div>
@@ -92,7 +90,7 @@
                 <img src="kinuski.png" alt="Kinuski" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Kinuskijuustokakku - 5,50 €</h3>
+                <h2>Kinuskijuustokakku - 5,50 €</h2>
                 <p>Makea kinuskikakku kermaisella täyteellä</p>
             </div>
         </div>
@@ -101,7 +99,7 @@
                 <img src="cheesecake.jpg" alt="Cheesecake" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Juustokakku - 3,00 €</h3>
+                <h2>Juustokakku - 3,00 €</h2>
                 <p>Pehmeä ja täyteläinen juustokakku</p>
             </div>
         </div>
@@ -110,12 +108,12 @@
                 <img src="tiramisu.png" alt="Tiramisu" width="200" height="210">
             </a>
             <div class="description">
-                <h3>Tiramisu - 4,00 €</h3>
+                <h2>Tiramisu - 4,00 €</h2>
                 <p>Italialainen kahvin makuinen jäkiruoka</p>
             </div>
         </div>
 </div>
-<h1>Kahvilat</h1>
+<h1 id="kahvilat">Kahvilat</h1>
 <div class="paikat-container"> 
         <div class="paikat">
             <h2>Kahvila 1</h2>
@@ -136,5 +134,65 @@
             <p>Puhelin: 010 555 1234</p>
         </div>
 </div>
-    </body>
+<div class="varaus-container">
+    
+    <div class="varaus-lomake">
+
+     <h1 id="pöytävaraukset">Pöytävaraukset</h1>
+
+<form>
+    <label for="nimi">Nimi:</label>
+    <input type="text" id="nimi" required><br>
+
+    <label for="sähköposti">Sähköposti:</label>
+    <input type="text" id="sähköposti" required><br>
+
+    <label for="puhelinnumero">Puhelinnumero:</label>
+    <input type="text" id="puhelinnumero" required><br>
+
+    <label for="päivä">Päivämäärä:</label>
+    <input type="date" id="päivä" required><br>
+
+    <label for="paikka">Sijainti:</label>
+    <select id="paikka">
+        <option>Kahvila 1</option>
+        <option>Kahvila 2</option>
+        <option>kahvila 3</option>
+    
+    </select><br>
+    
+    <label for="aika">Aika:</label>
+    <input type="time" id="aika" required><br>
+
+    <label for="guests">Vieraiden määrä:</label>
+    <select id="guests">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+    </select><br>
+
+<input type="submit" value="Lähetä">
+
+</form>
+    </div>
+
+    <div class ="varaus-kuvaus">
+        <h2>Varaa pöytä helposti</h2>
+        <p>Voit varata pöydän helposti täyttämällä lomakkeen. Pöytävaraus on voimassa tunnin valitsemastasi varausajasta alkaen. Yhteen pöytävaraukseen mahtuu enintään 5 henkilöä. Varaathan pöydän etukäteen ja saadut paikalle ajoissa.</p>
+</div>
+</div>
+
+<h1 id="meistä">Meistä</h1>
+<div class="kuva-container">
+    <img src="kahvila.png" alt="kahvila" width="100%">
+    <div class="teksti"> COFFEE HOME sai alkunsa unelmasta luoda paikka, jossa ihmiset voivat pysähtyä arjen kiireiden keskellä. Halusimme luoda kahvilan, jossa yhdistyvät hyvä kahvi, tuoreet leivonnaiset ja luonnonläheinen tunnelma.</div>
+</div>
+
+<footer>
+   <p>&copy; 2026 COFFEE HOME.</p>
+</footer>
+
+</body>
 </html>
